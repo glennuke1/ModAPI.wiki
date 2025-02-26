@@ -4,7 +4,7 @@ Welcome to the ModAPI wiki!
 Below is an example of how to create and attach a custom part (a carburetor) using this API.
 
 ```
-using eightyseven.ModAPI
+﻿using eightyseven.ModApi.Attachable;
 using UnityEngine;
 
 public class ExamplePartSetup : MonoBehaviour
